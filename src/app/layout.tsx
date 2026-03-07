@@ -30,9 +30,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark scroll-smooth">
-      <body className={`${inter.variable} ${jetbrainsMono.variable} antialiased selection:bg-accent/30 selection:text-white flex flex-col min-h-screen`}>
+      <body className={`${inter.variable} ${jetbrainsMono.variable} antialiased selection:bg-accent/30 selection:text-white flex flex-col min-h-screen bg-[#040504] relative`}>
+        {/* Global Ambient Glow */}
+        <div className="fixed inset-0 bg-[radial-gradient(ellipse_100%_150%_at_50%_10%,rgba(73,92,82,0.15)_0%,rgba(4,5,4,1)_100%)] -z-50 pointer-events-none" />
+
         <Navbar />
-        <main className="flex-1">
+        <main className="flex-1 relative z-0">
           {children}
         </main>
         <Footer />

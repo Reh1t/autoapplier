@@ -7,7 +7,7 @@ export default function CTA() {
     const [isModalOpen, setIsModalOpen] = useState(false);
 
     return (
-        <section className="relative bg-[#040504] py-32 px-6 overflow-hidden">
+        <section className="relative py-32 px-6 overflow-hidden">
             {/* Background aesthetic */}
             <div className="absolute inset-x-0 bottom-0 h-full bg-[radial-gradient(ellipse_60%_50%_at_50%_100%,rgba(73,92,82,0.15)_0%,rgba(4,5,4,0)_100%)] pointer-events-none" />
 

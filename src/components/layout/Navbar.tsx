@@ -1,8 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { motion, useScroll, useMotionValueEvent } from 'framer-motion';
 
 export default function Navbar() {
@@ -40,9 +39,9 @@ export default function Navbar() {
                 {/* Desktop Navigation */}
                 <nav className="hidden md:flex items-center gap-6 lg:gap-8 text-[13px] font-semibold tracking-wide">
                     <Link href="#support" className={`transition-colors ${isScrolled ? 'text-neutral-500 hover:text-black' : 'text-neutral-400 hover:text-white'}`}>Support</Link>
-                    <Link href="#changelog" className={`transition-colors ${isScrolled ? 'text-neutral-500 hover:text-black' : 'text-neutral-400 hover:text-white'}`}>Changelog</Link>
+                    {/* <Link href="#changelog" className={`transition-colors ${isScrolled ? 'text-neutral-500 hover:text-black' : 'text-neutral-400 hover:text-white'}`}>Changelog</Link> */}
                     <Link href="#pricing" className={`transition-colors ${isScrolled ? 'text-neutral-500 hover:text-black' : 'text-neutral-400 hover:text-white'}`}>Pricing</Link>
-                    <Link href="#businesses" className={`transition-colors ${isScrolled ? 'text-neutral-500 hover:text-black' : 'text-neutral-400 hover:text-white'}`}>Businesses</Link>
+                    {/* <Link href="#businesses" className={`transition-colors ${isScrolled ? 'text-neutral-500 hover:text-black' : 'text-neutral-400 hover:text-white'}`}>Businesses</Link> */}
                 </nav>
 
                 {/* CTA Actions */}

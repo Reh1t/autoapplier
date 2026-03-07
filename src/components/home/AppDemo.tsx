@@ -34,9 +34,9 @@ export default function AppDemo() {
     const visualY3 = useTransform(scrollYProgress, [0.6, 0.7, 1, 1], [20, 0, 0, 0]);
 
     return (
-        <section ref={containerRef} id="app-demo" className="relative bg-[#040504]">
+        <section ref={containerRef} id="app-demo" className="relative">
             {/* Shared Background aesthetic */}
-            <div className="absolute inset-0 bg-[#040504] -z-20" />
+            {/* Ambient background removed to allow global body color to bleed through */}
             <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_50%_at_50%_50%,rgba(73,92,82,0.15)_0%,rgba(4,5,4,1)_100%)] -z-10" />
             <div className="absolute inset-0 opacity-[0.03] mix-blend-screen bg-[url('https://grainy-gradients.vercel.app/noise.svg')] pointer-events-none -z-10"></div>
 
@@ -105,7 +105,7 @@ export default function AppDemo() {
                         <motion.div style={{ opacity: opacity3 }} className="space-y-4 pr-0 md:pr-12">
                             <div className="text-white md:text-[#a0cfae] text-sm font-bold tracking-widest uppercase shadow-black drop-shadow-md">Automated Dashboard</div>
                             <h2 className="text-4xl md:text-5xl font-serif text-white tracking-tight leading-[1.1] shadow-black drop-shadow-md">
-                                A tracker where applications don't get lost
+                                A tracker where applications don&apos;t get lost
                             </h2>
                             <p className="text-neutral-400 text-[16px] md:text-[18px] leading-relaxed font-medium">
                                 See exactly where we applied, when, and what the response was. Switch between Approve First or Fully Auto anytime. Blacklist your current employer and unwanted companies to ensure discrete job hunting.
@@ -145,7 +145,7 @@ export default function AppDemo() {
                         <div className="space-y-3 text-neutral-400">
                             <p className="text-white/70">{'>'} Initializing job search protocol...</p>
                             <p>{'>'} Scanning LinkedIn for matching roles...</p>
-                            <p>{'>'} Found 142 matches for "Frontend Engineer".</p>
+                            <p>{'>'} Found 142 matches for &quot;Frontend Engineer&quot;.</p>
                             <p>{'>'} Generating curated cover letters...</p>
                             <p className="animate-pulse">{'>'} Submitting applications [12/142]...</p>
                         </div>

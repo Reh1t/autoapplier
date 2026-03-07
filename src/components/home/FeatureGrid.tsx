@@ -27,7 +27,7 @@ const features = [
 
 export default function FeatureGrid() {
     return (
-        <section className="relative bg-[#040504] py-32 px-6 border-t border-white/5">
+        <section className="relative py-32 px-6 border-t border-white/5">
             <div className="max-w-7xl mx-auto">
                 <div className="text-center max-w-2xl mx-auto mb-20">
                     <h2 className="text-3xl md:text-5xl font-serif text-white tracking-tight mb-4 drop-shadow-md">

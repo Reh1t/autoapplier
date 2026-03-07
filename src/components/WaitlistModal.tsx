@@ -64,7 +64,7 @@ export default function WaitlistModal() {
 
                         <h2 className="text-2xl font-bold text-white mb-2">Join the Waitlist</h2>
                         <p className="text-neutral-400 mb-8 text-sm leading-relaxed">
-                            We're letting people in gradually. Reserve your spot for early access to the automated job application platform.
+                            We&apos;re letting people in gradually. Reserve your spot for early access to the automated job application platform.
                         </p>
 
                         <form onSubmit={handleSubmit} className="space-y-4">

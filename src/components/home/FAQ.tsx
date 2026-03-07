@@ -31,7 +31,7 @@ export default function FAQ() {
     const [openIndex, setOpenIndex] = useState<number | null>(null);
 
     return (
-        <section className="relative bg-[#040504] py-32 px-6 border-t border-white/5">
+        <section className="relative py-32 px-6 border-t border-white/5">
             <div className="max-w-4xl mx-auto">
                 <div className="text-center mb-16">
                     <h2 className="text-3xl md:text-5xl font-serif text-white tracking-tight mb-4 drop-shadow-md">

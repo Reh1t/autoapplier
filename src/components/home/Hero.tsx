@@ -24,7 +24,6 @@ export default function Hero() {
     return (
         <section className="relative min-h-[90vh] flex flex-col justify-center items-center overflow-hidden px-6 pt-32 pb-16">
             {/* Background ambient glow matching Eden's dark green aesthetic */}
-            <div className="absolute inset-0 bg-[#040504] -z-20" />
             <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_70%_at_50%_40%,rgba(73,92,82,0.4)_0%,rgba(4,5,4,1)_100%)] -z-10" />
 
             {/* Tiny stylized dust/stars effect overlay (optional css background) */}

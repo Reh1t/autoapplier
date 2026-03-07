@@ -56,7 +56,7 @@ export default function ContextConvergence() {
 
     return (
         // Height 300vh allows for plenty of scrolling while pinned
-        <section ref={containerRef} className="relative h-[300vh] bg-[#040504]">
+        <section ref={containerRef} className="relative h-[300vh]">
 
             {/* Dark gradient overlay to blend perfectly with the bottom of Section 2 */}
             <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-[#040504] to-transparent z-10" />
