@@ -48,7 +48,6 @@ export default function AppDemo() {
                     className="sticky top-0 w-full flex flex-col justify-end pb-6"
                     style={{
                         height: '180px',
-                        maskImage: 'linear-gradient(to bottom, black 50%, transparent 100%)',
                     }}
                 >
                     <div className="max-w-7xl mx-auto px-6 w-full flex justify-center text-center">
