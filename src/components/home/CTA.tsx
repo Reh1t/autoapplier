@@ -11,10 +11,10 @@ export default function CTA() {
 
             <div className="max-w-4xl mx-auto relative z-10 font-serif text-center flex flex-col items-center">
                 <h2 className="text-4xl md:text-6xl font-semibold text-white tracking-tight leading-[1.1] mb-6">
-                    Ready to put your job search on autopilot?
+                    Ready to completely automate your job hunt?
                 </h2>
                 <p className="text-neutral-400 text-lg md:text-xl font-medium leading-relaxed mb-10 max-w-2xl">
-                    Join thousands of professionals landing interviews without the manual grind. The complete AI job search ecosystem is waiting for you.
+                    Stop filling out forms and start taking interviews. Join the waitlist for the only zero-touch job search ecosystem.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto justify-center">
                     <button

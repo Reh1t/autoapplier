@@ -51,7 +51,7 @@ export default function Hero() {
                             whileTap={{ scale: 0.95 }}
                             className="bg-white text-black font-semibold text-[15px] px-8 py-3 rounded-xl shadow-[0_0_20px_rgba(255,255,255,0.1)] transition-shadow duration-300 group-hover:shadow-[0_0_30px_rgba(255,255,255,0.2)] cursor-pointer"
                         >
-                            Try Auto Apply
+                            Get Early Access
                         </motion.div>
                     </button>
                     <p className="text-[12px] text-neutral-500 max-w-xs mx-auto">

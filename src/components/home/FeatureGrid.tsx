@@ -5,7 +5,7 @@ import { motion } from 'framer-motion';
 const features = [
     {
         title: "AI Job Agent",
-        description: "Works quietly while you do anything else. Sends out hundreds of applications in minutes.",
+        description: "Works quietly in the background while you write code or live your life. Submits highly-tailored applications at scale.",
         delay: 0
     },
     {
@@ -20,7 +20,7 @@ const features = [
     },
     {
         title: "AI Cover Letter Generator",
-        description: "Generate perfectly matched cover letters that showcase your relevant experience and pass ATS checks every time.",
+        description: "Generates pixel-perfect, context-aware cover letters that actually sound like you and highlight your exact relevant stack.",
         delay: 0.3
     }
 ];

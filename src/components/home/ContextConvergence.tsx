@@ -64,10 +64,10 @@ export default function ContextConvergence() {
                 {/* Header Text - No animation, just scrolls up and sticks */}
                 <div className="w-full text-center max-w-3xl px-6 z-20 flex flex-col items-center gap-4 shrink-0">
                     <h2 className="text-3xl md:text-5xl font-serif text-white tracking-tight drop-shadow-md">
-                        Automation Is Better When It Handles The Entire Workflow
+                        True Automation Means Zero Data Entry
                     </h2>
                     <p className="text-neutral-400 text-[16px] md:text-lg font-medium leading-relaxed drop-shadow-md max-w-2xl">
-                        Spreadsheets take 7 hours a week just to maintain. Autofill extensions still require you to click through endless Workday forms. Manual applying leaves you shouting into a void.
+                        Spreadsheets take hours to maintain. Autofill extensions still force you to click through endless application portals. Manual applying leaves you shouting into a void. AutoApplier handles the entire loop.
                     </p>
                 </div>
 
