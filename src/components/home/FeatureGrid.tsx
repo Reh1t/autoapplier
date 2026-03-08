@@ -46,7 +46,7 @@ export default function FeatureGrid() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true, margin: "-100px" }}
                             transition={{ duration: 0.6, delay: feature.delay, ease: "easeOut" }}
-                            className="bg-[#171717] rounded-2xl p-6 md:p-8 border border-white/5 flex flex-col gap-4 shadow-xl hover:bg-[#1a1a1a] transition-colors"
+                            className="bg-white/5 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-white/10 flex flex-col gap-4 shadow-xl hover:bg-white/10 transition-colors"
                         >
                             <h4 className="text-white text-xl font-semibold tracking-tight">
                                 {feature.title}

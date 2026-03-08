@@ -48,7 +48,7 @@ export default function FAQ() {
                         return (
                             <div
                                 key={index}
-                                className="border border-white/10 rounded-2xl bg-[#171717] overflow-hidden transition-colors hover:border-white/20"
+                                className="border border-white/10 rounded-2xl bg-[#060907]/60 backdrop-blur-sm overflow-hidden transition-colors hover:border-white/20"
                             >
                                 <button
                                     onClick={() => setOpenIndex(isOpen ? null : index)}

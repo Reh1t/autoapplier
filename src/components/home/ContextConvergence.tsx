@@ -58,9 +58,6 @@ export default function ContextConvergence() {
         // Height 300vh allows for plenty of scrolling while pinned
         <section ref={containerRef} className="relative h-[300vh]">
 
-            {/* Dark gradient overlay to blend perfectly with the bottom of Section 2 */}
-            <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-[#040504] to-transparent z-10" />
-
             {/* Sticky Container - Pins just below navbar when scrolled to */}
             <div className="sticky top-[80px] h-[calc(100vh-80px)] w-full flex flex-col items-center justify-start pt-8 overflow-hidden pb-12">
 
@@ -89,7 +86,8 @@ export default function ContextConvergence() {
                         className="absolute inset-0 m-auto w-24 h-24 bg-[#0a0a0a] border border-white/20 rounded-3xl shadow-[0_0_50px_rgba(73,92,82,0.5)] z-20 flex items-center justify-center"
                     >
                         {/* AutoApplier Logo representation */}
-                        <div className="w-12 h-12 bg-white rounded-xl border-[4px] border-[#040504] relative">
+                        {/* Pulse Icon matching the new background colour context */}
+                        <div className="w-12 h-12 bg-white rounded-xl border-[4px] border-[#060907] relative">
                             <div className="absolute inset-1 bg-[#0a0a0a] rounded-lg"></div>
                         </div>
                     </motion.div>

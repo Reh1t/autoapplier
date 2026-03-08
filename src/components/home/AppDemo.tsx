@@ -35,10 +35,6 @@ export default function AppDemo() {
 
     return (
         <section ref={containerRef} id="app-demo" className="relative">
-            {/* Shared Background aesthetic */}
-            {/* Ambient background removed to allow global body color to bleed through */}
-            <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_50%_at_50%_50%,rgba(73,92,82,0.15)_0%,rgba(4,5,4,1)_100%)] -z-10" />
-            <div className="absolute inset-0 opacity-[0.03] mix-blend-screen bg-[url('https://grainy-gradients.vercel.app/noise.svg')] pointer-events-none -z-10"></div>
 
             {/* Sticky Screen Fades (Fog) & Header */}
             {/* 
@@ -52,7 +48,7 @@ export default function AppDemo() {
                     className="sticky top-0 w-full flex flex-col justify-end pb-6"
                     style={{
                         height: '180px',
-                        background: 'linear-gradient(to bottom, #040504 50%, rgba(4,5,4,0.95) 75%, transparent 100%)'
+                        maskImage: 'linear-gradient(to bottom, black 50%, transparent 100%)',
                     }}
                 >
                     <div className="max-w-7xl mx-auto px-6 w-full flex justify-center text-center">
@@ -62,12 +58,9 @@ export default function AppDemo() {
                     </div>
                 </div>
 
-                {/* Bottom Fog - softens the entrance of scrolling text from the bottom */}
+                {/* Bottom spacer block to balance the flex items, now using mask-image or transparent instead of solid opaque */}
                 <div
                     className="sticky top-[calc(100vh-150px)] w-full h-[150px]"
-                    style={{
-                        background: 'linear-gradient(to top, #040504 20%, rgba(4,5,4,0.8) 60%, transparent 100%)'
-                    }}
                 />
             </div>
 

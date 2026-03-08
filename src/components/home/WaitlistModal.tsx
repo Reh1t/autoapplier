@@ -27,7 +27,7 @@ export default function WaitlistModal({ isOpen, onClose }: WaitlistModalProps) {
                             animate={{ opacity: 1, scale: 1, y: 0 }}
                             exit={{ opacity: 0, scale: 0.95, y: 20 }}
                             onClick={(e) => e.stopPropagation()}
-                            className="bg-[#0a0a0a] border border-white/10 rounded-3xl p-8 w-full max-w-lg relative shadow-2xl"
+                            className="bg-[#060907] border border-white/10 rounded-3xl p-8 w-full max-w-lg relative shadow-[0_0_50px_rgba(73,110,88,0.2)]"
                         >
                             <button
                                 onClick={onClose}
@@ -51,7 +51,7 @@ export default function WaitlistModal({ isOpen, onClose }: WaitlistModalProps) {
                                         type="email"
                                         required
                                         placeholder="name@email.com"
-                                        className="w-full bg-[#171717] border border-white/10 rounded-xl px-4 py-3 text-white placeholder:text-neutral-600 focus:outline-none focus:border-[#a0cfae] transition-colors"
+                                        className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder:text-neutral-500 focus:outline-none focus:border-[#a0cfae] transition-colors backdrop-blur-sm"
                                     />
                                 </div>
                                 <button

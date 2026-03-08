@@ -25,9 +25,9 @@ export default function Navbar() {
             >
                 {/* Logo / Brand */}
                 <Link href="/" className="flex items-center gap-2 group shrink-0">
-                    <div className={`w-7 h-7 md:w-8 md:h-8 rounded-lg flex items-center justify-center transition-transform group-hover:scale-105 ${isScrolled ? 'bg-black' : 'bg-white'
+                    <div className={`w-7 h-7 md:w-8 md:h-8 rounded-lg flex items-center justify-center transition-transform group-hover:scale-105 ${isScrolled ? 'bg-[#060907]' : 'bg-white'
                         }`}>
-                        <div className={`w-3.5 h-3.5 md:w-4 md:h-4 rounded-sm ${isScrolled ? 'bg-white' : 'bg-black'
+                        <div className={`w-3.5 h-3.5 md:w-4 md:h-4 rounded-sm ${isScrolled ? 'bg-white' : 'bg-[#060907]'
                             }`} />
                     </div>
                     <span className={`font-bold text-lg md:text-xl tracking-tight transition-colors ${isScrolled ? 'text-black' : 'text-white'
@@ -56,7 +56,7 @@ export default function Navbar() {
                     )}
                     <button
                         onClick={() => window.dispatchEvent(new CustomEvent('open-waitlist'))}
-                        className={`text-[12px] md:text-[13px] font-semibold tracking-wide px-4 py-1.5 md:py-2 rounded-xl hover:scale-105 transition-all ${isScrolled ? 'bg-neutral-900 text-white hover:bg-black' : 'bg-white text-black hover:bg-neutral-200'
+                        className={`text-[12px] md:text-[13px] font-semibold tracking-wide px-4 py-1.5 md:py-2 rounded-xl hover:scale-105 transition-all ${isScrolled ? 'bg-[#1a231c] text-white hover:bg-[#060907]' : 'bg-white text-black hover:bg-neutral-200'
                             }`}
                     >
                         Sign Up

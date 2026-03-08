@@ -23,11 +23,6 @@ export default function Hero() {
 
     return (
         <section className="relative min-h-[90vh] flex flex-col justify-center items-center overflow-hidden px-6 pt-32 pb-16">
-            {/* Background ambient glow matching Eden's dark green aesthetic */}
-            <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_70%_at_50%_40%,rgba(73,92,82,0.4)_0%,rgba(4,5,4,1)_100%)] -z-10" />
-
-            {/* Tiny stylized dust/stars effect overlay (optional css background) */}
-            <div className="absolute inset-0 opacity-[0.03] mix-blend-screen bg-[url('https://grainy-gradients.vercel.app/noise.svg')] pointer-events-none -z-10"></div>
 
             <motion.div
                 className="max-w-3xl mx-auto text-center z-10"
