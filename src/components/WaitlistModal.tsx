@@ -3,6 +3,8 @@
 import { motion, AnimatePresence } from 'framer-motion';
 import { useState, useEffect } from 'react';
 
+import { supabase } from '@/lib/supabase';
+
 export default function WaitlistModal() {
     const [isOpen, setIsOpen] = useState(false);
     const [email, setEmail] = useState('');
@@ -21,15 +23,47 @@ export default function WaitlistModal() {
         setStatus('loading');
 
         try {
-            // Simulate API call to Supabase
-            await new Promise(resolve => setTimeout(resolve, 1500));
-            setStatus('success');
+            if (!process.env.NEXT_PUBLIC_SUPABASE_URL || !process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY) {
+                console.error('Supabase credentials missing. Check your .env.local file.');
+                setStatus('error');
+                return;
+            }
+
+            const { error } = await supabase
+                .from('Waitlist')
+                .insert([{
+                    id: crypto.randomUUID(),
+                    email
+                }]);
+
+            if (error) {
+                // Handle unique constraint (e.g., email already exists)
+                if (error.code === '23505') {
+                    setStatus('success'); // Still show success if they're already on it
+                } else {
+                    throw error;
+                }
+            } else {
+                setStatus('success');
+            }
+
             setTimeout(() => {
                 setIsOpen(false);
-                setTimeout(() => setStatus('idle'), 500);
+                setTimeout(() => {
+                    setStatus('idle');
+                    setEmail('');
+                }, 500);
             }, 2000);
-        } catch {
+        } catch (err: any) {
+            console.error('Waitlist error details:', {
+                message: err.message,
+                details: err.details,
+                hint: err.hint,
+                code: err.code,
+                fullError: err
+            });
             setStatus('error');
+            setTimeout(() => setStatus('idle'), 3000);
         }
     };
 
